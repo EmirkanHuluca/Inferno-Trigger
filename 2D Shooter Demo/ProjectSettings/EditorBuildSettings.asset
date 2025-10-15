@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuScene.unity
+    guid: 99b8ca994d1a13e42ac05ec92f5a8774
+  - enabled: 0
+    path: Assets/Scenes/LoadingScene.unity
+    guid: 5e989e732918e2a4fb43788322c4863e
+  - enabled: 1
+    path: Assets/Scenes/Main.unity
+    guid: ad999ec2f5703fe438334913c38288e8
+  - enabled: 1
+    path: Assets/Scenes/Main 1.unity
+    guid: a8b914f8147978342b3b93e7eb7810eb
+  - enabled: 1
+    path: Assets/Scenes/Main 2.unity
+    guid: 73f4dce509eed114fb669565589dba21
+  - enabled: 1
+    path: Assets/Scenes/Main 3.unity
+    guid: 11409b80ccbf0f4448d93d4054add5d6
+  - enabled: 1
+    path: Assets/Scenes/Main 4.unity
+    guid: 2e22adca2d1db884ca8195fbaaf54643
+  - enabled: 1
+    path: Assets/Scenes/Main 5.unity
+    guid: 78219e4d9821fc949944a2d3831e817c
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 307efd0f47c77054ba9ca56b64a8ab1b, type: 2}
